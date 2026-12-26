@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "config_revision": 1,
+  "experiment_id": "alpha_balance_01",
+  "selection_mode": "fixed",
+  "active_curve": "B",
+  "weights": {
+    "A": 10,
+    "B": 80,
+    "C": 10
+  }
+}

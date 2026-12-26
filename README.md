@@ -1,0 +1,1 @@
+Edit balance.json on main. Increment config_revision for each change. Change experiment_id for a new cohort. Use selection_mode fixed (active_curve A, B or C), random (uniform) or weighted (relative nonnegative weights, at least one positive). Keep all fields. Changes affect new runs after propagation.
